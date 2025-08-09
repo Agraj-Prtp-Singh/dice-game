@@ -68,6 +68,8 @@ export default GamePlay;
 
 const MainContainer = styled.div`
   padding-top: 70px;
+  margin-left: 30px;
+  margin-right: 30px;
   .top-section {
     display: flex;
     justify-content: space-between;
